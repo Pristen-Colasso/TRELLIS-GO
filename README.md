@@ -482,17 +482,6 @@ Please keep changes focused, preserve deterministic output, and add tests for ne
 
 ---
 
-## 📜 License & Acknowledgments
-
-go-trellis is released under the **MIT License**.
-
-Special thanks to:
-
-- [`golang.org/x/tools/go/packages`](https://pkg.go.dev/golang.org/x/tools/go/packages) — package loading and module graph discovery
-- [`golang.org/x/tools/go/analysis`](https://pkg.go.dev/golang.org/x/tools/go/analysis) — Go static-analysis conventions and infrastructure
-- [`gopkg.in/yaml.v3`](https://pkg.go.dev/gopkg.in/yaml.v3) — YAML configuration parsing
-
----
 
 ## 🗺️ Roadmap
 
