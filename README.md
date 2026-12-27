@@ -451,37 +451,6 @@ These are **by design for performance**: trellis favors deterministic, fast modu
 
 ---
 
-## 🤝 Contributing & Development Setup
-
-Contributions are welcome.
-
-1. Fork the repository.
-2. Create a focused feature or fix branch.
-3. Make and test your changes.
-4. Open a pull request with motivation, behavior changes, and validation details.
-
-```bash
-# Install module dependencies
-go mod download
-
-# Run the complete test suite
-go test ./...
-
-# Build trellis
-go build ./cmd/trellis
-```
-
-For the fastest feedback loop, run only the relevant package tests first, then run the complete suite:
-
-```bash
-go test ./internal/suggestions
-go test ./...
-```
-
-Please keep changes focused, preserve deterministic output, and add tests for new analysis behavior.
-
----
-
 
 ## 🗺️ Roadmap
 
